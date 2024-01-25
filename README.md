@@ -164,3 +164,5 @@ spec:
 - historical data stored for 7 days only
 
 MIT • [github](https://github.com/container-mon/cmspcs) • [docs](https://cmspcs.io/docs)
+
+# PR Merge: 2026-07-27 16:09:54
